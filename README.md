@@ -1,2 +1,2 @@
 # expense-tracker
-This repo is about front end &amp; back end code repo for expense tracker website
+This repo is about frontend & backend code repo for expense tracker website
